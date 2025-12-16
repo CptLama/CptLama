@@ -1,16 +1,23 @@
-## Hi there 👋
+### Hi there! 👋
 
-<!--
-**CptLama/CptLama** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Piotr**.
 
-Here are some ideas to get you started:
+I am an aspiring **Cybersecurity Specialist** building my foundation in IT systems and networking. This repository serves as a place for my notes, scripts, and lab configurations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🚀 Current Focus:
+> "Security is not a product, but a process."
+
+I am currently mastering the basics of hardware and networking (**IT Essentials**) to build a solid groundwork for my future career in **Cybersecurity**.
+
+#### 🎓 Certification Path:
+* 🖥️ **Cisco IT Essentials**
+* 🪛 **CompTIA A+**
+* 🎯 Next: Security+, Linux+
+
+#### 🛠️ Technical Skills:
+* **OS:** Windows 10/11, Linux (Ubuntu/Debian/i use Arch btw)
+* **Hardware:** PC Assembly, Diagnostics, Upgrades (RAM/Storage)
+* **Networking:** TCP/IP, DNS, DHCP, WiFi Configuration
+* **Virtualization:** VirtualBox, VMware Player
+* **Security:** Basic Firewalls, Malware Removal, Account Management
+* **Scripting:** Basic PowerShell / Bash
